@@ -1,1 +1,1 @@
-# nyaterm-plugins-mac-address-query
+# nyaterm-plugins-tools
