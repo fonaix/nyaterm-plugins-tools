@@ -1,0 +1,26 @@
+schema_version = 2
+id = "mac-address-query"
+name = "MAC 地址查询"
+version = "0.1.0"
+authors = ["fonaix"]
+publisher = "fonaix"
+description = "离线提取并查询 MAC 地址的 OUI 厂商信息"
+host_version = ">=2.0.8"
+api_version = "2.0.0"
+component = "plugin.wasm"
+capabilities = ["ui"]
+
+[contributions]
+terminal_menu = ["lookup"]
+
+[[actions]]
+id = "lookup"
+name = "查询 MAC 地址厂商"
+description = "从终端选中内容或 mac 参数中提取 MAC 地址并查询厂商，结果按行输出"
+result = "text"
+
+[[actions.parameters]]
+id = "mac"
+name = "MAC 地址"
+kind = "string"
+required = false

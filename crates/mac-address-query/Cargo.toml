@@ -1,0 +1,19 @@
+[package]
+name = "mac-address-query"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Offline MAC address OUI vendor lookup plugin for NyaTerm"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nyaterm-plugin-api = { git = "https://github.com/fonaix/nyaterm.git", rev = "7ad9ffee8803884076d48d08ff2776bd8de3b6bd" }
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = "debuginfo"
